@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Micah Oluwatobi Jonathan — Electrical Engineer &amp; Builder</title>
+<meta name="description" content="Electrical & Electronics Engineering student and self-taught software builder. Portfolio of Invo, Cernico, and other shipped projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+  <span class="toggle-label mono">dark</span>
+</button>
+
+<!-- spine: the circuit trace that runs the length of the page -->
+<svg class="spine" id="spine-svg" viewBox="0 0 4 2000" preserveAspectRatio="none" aria-hidden="true">
+  <path id="spine-path" d="M 2 0 L 2 2000" />
+</svg>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <p class="eyebrow mono">EE STUDENT — COVENANT UNIVERSITY · OTA, NIGERIA</p>
+    <h1 class="hero-name">Micah Oluwatobi<br>Jonathan</h1>
+    <div class="hero-bridge">
+      <span class="node-label">Hardware</span>
+      <svg class="bridge-wire" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true">
+        <circle class="node" cx="6" cy="12" r="4"></circle>
+        <path d="M 10 12 L 70 12 L 80 4 L 120 4 L 130 12 L 190 12"></path>
+        <circle class="node node-fill" cx="194" cy="12" r="4"></circle>
+      </svg>
+      <span class="node-label">Software</span>
+    </div>
+    <p class="hero-sub">Final-year Electrical &amp; Electronics Engineering student who designs power distribution systems by day and ships full-stack products at night — built with deliberate, AI-assisted development rather than a CS degree.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View the work</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+    <div class="hero-meta mono">
+      <span>CGPA 4.69/5.00 · First Class</span>
+      <span class="dot">·</span>
+      <span>Graduating Oct 2026</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="section" id="about">
+    <div class="section-inner two-col">
+      <div class="col-label">
+        <span class="node-marker" aria-hidden="true"></span>
+        <h2>About</h2>
+      </div>
+      <div class="col-body">
+        <p>I'm an Electrical &amp; Electronics Engineering student at Covenant University, currently interning on commercial power distribution design — AutoCAD layouts, load calculations, distribution board scheduling, the kind of work that has to be exactly right because it ends up inside a real building.</p>
+        <p>Outside of the curriculum, I taught myself to build software the way most engineers learn a new instrument: by needing it. No CS background — I work with AI as a development partner, but I own the architecture, debug the failures, and ship things that real people use. Invo has live users sending real invoices. That distinction matters to me more than the label "developer."</p>
+        <p>I'm methodical by nature. I'd rather understand a concept in plain terms before I touch a single line of code or a single cable run, and I build at night and on weekends because the questions don't wait for office hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <div class="col-label standalone">
+        <span class="node-marker" aria-hidden="true"></span>
+        <h2>Software Projects</h2>
+      </div>
+      <p class="section-intro">Shipped, deployed, and in active use — not tutorials.</p>
+
+      <div class="project-grid">
+
+        <article class="project-card featured">
+          <div class="project-status mono">LIVE · IN PRODUCTION</div>
+          <h3>Invo</h3>
+          <p class="project-tagline">Invoicing SaaS for small businesses</p>
+          <p class="project-desc">A full invoicing platform built end-to-end — businesses generate branded PDF invoices, manage multiple business profiles, and get automated payment reminders without touching a spreadsheet.</p>
+          <ul class="project-features">
+            <li>Google OAuth, multi-business support, PDF export</li>
+            <li>Automated email reminders with free/premium tier logic</li>
+            <li>React + Vite frontend, Node/Express backend, Supabase (Postgres)</li>
+          </ul>
+          <div class="project-stack mono">React · Vite · Node.js · Express · Supabase · Resend · Vercel · Render</div>
+          <a class="project-link" href="https://github.com/Micah-Jonathan/INVO-FRONTEND" target="_blank" rel="noopener">View repository →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-status mono">IN PROGRESS</div>
+          <h3>Cernico</h3>
+          <p class="project-tagline">Decision &amp; accountability platform</p>
+          <p class="project-desc">A B2C app for tracking commitments and follow-through, surfacing behavioral patterns through structured data rather than guesswork. Named after the Latin root <em>cern-</em>, "to judge, discern."</p>
+          <ul class="project-features">
+            <li>Five-table schema with row-level security</li>
+            <li>Timezone-aware scheduled check-ins</li>
+            <li>Free tier + gated pattern-insight engine</li>
+          </ul>
+          <div class="project-stack mono">React · Vite · Tailwind · Supabase · PWA</div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-status mono">SHIPPED</div>
+          <h3>Phishing Detection Tool</h3>
+          <p class="project-tagline">Machine learning email classifier</p>
+          <p class="project-desc">An XGBoost model trained to flag phishing emails, built while learning Python and ML from the ground up.</p>
+          <ul class="project-features">
+            <li>13,552 emails, 20 engineered features</li>
+            <li>98.82% classification accuracy</li>
+          </ul>
+          <div class="project-stack mono">Python · XGBoost · scikit-learn</div>
+          <a class="project-link" href="https://github.com/Micah-Jonathan/phishing-detector" target="_blank" rel="noopener">View repository →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-status mono">DEPLOYED</div>
+          <h3>Imposter Game</h3>
+          <p class="project-tagline">Real-time multiplayer social deduction game</p>
+          <p class="project-desc">A browser-based word game with bot support and live multiplayer sync, built to explore real-time architecture.</p>
+          <ul class="project-features">
+            <li>10 categories, 50 word pairs each</li>
+            <li>Socket.io live sync, scripted bot fallback</li>
+          </ul>
+          <div class="project-stack mono">Node.js · Express · Socket.io · React · Vite</div>
+          <a class="project-link" href="https://github.com/Micah-Jonathan/Imposter-game" target="_blank" rel="noopener">View repository →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="engineering">
+    <div class="section-inner two-col">
+      <div class="col-label">
+        <span class="node-marker" aria-hidden="true"></span>
+        <h2>Engineering Work</h2>
+      </div>
+      <div class="col-body">
+
+        <div class="eng-entry">
+          <div class="eng-head">
+            <h3>Electrical Building Services Design</h3>
+            <span class="eng-date mono">Mar 2025 – Aug 2025</span>
+          </div>
+          <p class="eng-org">Engineering Intern, Laralek Ultimate Limited</p>
+          <p>Designed complete power layouts for commercial building floor plans in AutoCAD, performed load calculations, and prepared distribution board schedules using diversity principles — including schematics for normal and UPS-backed power systems, and coordination with mechanical and plumbing teams to resolve clashes.</p>
+        </div>
+
+        <div class="eng-entry">
+          <div class="eng-head">
+            <h3>Solar-Powered Floor-Cleaning Robot</h3>
+            <span class="eng-date mono">Final Year Project</span>
+          </div>
+          <p class="eng-org">Supervised by Dr. Ojewande Adekunle, Covenant University</p>
+          <p>An autonomous floor-cleaning robot with obstacle avoidance, built around an ATmega328P (Arduino Uno), CN3065 solar charging module, and a 2S2P lithium battery pack. Three HC-SR04 ultrasonic sensors handle obstacle detection, an L298N driver controls differential drive, and a 2N2222 transistor switches the vacuum motor.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <div class="col-label standalone">
+        <span class="node-marker" aria-hidden="true"></span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4 class="mono">ENGINEERING</h4>
+          <p>Electrical Building Services Design, Power Layout Design, Load Calculations, Distribution Board Scheduling, Cable Sizing, UPS Integration, AutoCAD</p>
+        </div>
+        <div class="skill-group">
+          <h4 class="mono">SOFTWARE</h4>
+          <p>JavaScript, React, Node.js / Express, REST APIs, SQL &amp; PostgreSQL (Supabase), Python (XGBoost, scikit-learn), Git</p>
+        </div>
+        <div class="skill-group">
+          <h4 class="mono">TOOLS</h4>
+          <p>MATLAB, Proteus, Multisim, Cisco Packet Tracer, Vercel, Render</p>
+        </div>
+        <div class="skill-group">
+          <h4 class="mono">WAY OF WORKING</h4>
+          <p>AI-assisted development, one feature at a time, mockup-before-code, methodical debugging</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-contact" id="contact">
+    <div class="section-inner">
+      <div class="col-label standalone">
+        <span class="node-marker" aria-hidden="true"></span>
+        <h2>Get in Touch</h2>
+      </div>
+      <p class="contact-intro">Open to Graduate Electrical Engineer roles, and always glad to talk about anything I've built.</p>
+      <div class="contact-links">
+        <a href="mailto:micahjonathan834@gmail.com" class="contact-link">
+          <span class="mono">EMAIL</span>
+          <span>micahjonathan834@gmail.com</span>
+        </a>
+        <a href="https://linkedin.com/in/micah-jonathan-681472249" class="contact-link" target="_blank" rel="noopener">
+          <span class="mono">LINKEDIN</span>
+          <span>linkedin.com/in/micah-jonathan-681472249</span>
+        </a>
+        <a href="https://github.com/Micah-Jonathan" class="contact-link" target="_blank" rel="noopener">
+          <span class="mono">GITHUB</span>
+          <span>github.com/Micah-Jonathan</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="mono">Designed &amp; built by Micah — bridge between two disciplines, one trace at a time.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
